@@ -1,0 +1,5 @@
+Model,Train Acc,Test Acc,Gap (%),F1 (Test),Diagnosis
+svm,1.0,0.8675,13.25,0.8658,Overfitting
+nb,0.9881,0.8425,14.56,0.8405,Overfitting
+lr,1.0,0.8675,13.25,0.8651,Overfitting
+Stacking Ensemble,1.0,0.8675,13.25,0.8658,Overfitting
